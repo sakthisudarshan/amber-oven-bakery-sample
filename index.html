@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amber Oven Bakery | Sample website</title>
+<style>
+:root{--ink:#2b1d14;--muted:#6f5b4d;--amber:#b4530f;--cream:#fdf7ee;--card:#fff;--line:#eaddcb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:system-ui,"Segoe UI",sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:5px 10px}
+header{position:sticky;top:0;background:#fffaf2f2;border-bottom:1px solid var(--line);z-index:2}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;padding-top:12px;padding-bottom:12px}
+.brand{font:700 21px Georgia,serif;color:var(--amber);text-decoration:none}
+nav{display:flex;gap:18px}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--amber)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}
+.hero{padding:80px 0;text-align:center;background:linear-gradient(160deg,#fbe4c4,var(--cream))}
+h1{font-size:clamp(32px,6vw,52px);margin-bottom:14px}
+.hero p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:18px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;background:var(--amber);color:#fff;border:2px solid var(--amber);border-radius:8px;padding:11px 22px;font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--amber)}
+section{padding:56px 0}
+h2{font-size:30px;margin-bottom:20px;text-align:center}
+.lead{max-width:640px;margin:0 auto;text-align:center;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin-bottom:6px}
+.card p{color:var(--muted)}
+figure{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+figure svg{display:block;width:100%;height:auto}
+figcaption{padding:10px 14px;font-size:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:12px}
+input,textarea{width:100%;margin-top:4px;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+input:focus,textarea:focus{outline:2px solid var(--amber)}
+.error{color:#b00020;font-weight:400;display:block;min-height:0}
+#status{margin-top:12px;font-weight:600}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px}
+td{padding:6px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right}
+.map{height:150px;border-radius:10px;border:1px dashed var(--amber);display:grid;place-items:center;color:var(--muted);text-align:center;padding:10px;margin-bottom:16px}
+footer{text-align:center;padding:24px 20px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="demo">Sample website for a made-up business. Contact details are placeholders.</div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Amber Oven Bakery</a>
+    <nav><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Fresh bread, baked every morning</h1>
+      <p>Breads, cakes and snacks made in small batches. Order ahead and collect when it suits you.</p>
+      <div class="buttons">
+        <a class="btn" href="https://wa.me/910000000000" target="_blank" rel="noopener">Order on WhatsApp</a>
+        <a class="btn alt" href="tel:+910000000000">Call us</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About us</h2>
+      <p class="lead">Amber Oven is a neighbourhood bakery. We start before sunrise, use simple ingredients and sell what we bake the same day.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <div class="grid">
+        <div class="card"><h3>Daily bread</h3><p>Sandwich loaves, buns and whole wheat bread, ready from 7 am.</p></div>
+        <div class="card"><h3>Custom cakes</h3><p>Birthday and celebration cakes. Please order two days ahead.</p></div>
+        <div class="card"><h3>Party orders</h3><p>Puffs, cookies and snack boxes for offices and events.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>From our oven</h2>
+      <div class="grid">
+        <figure>
+          <svg viewBox="0 0 240 150" role="img" aria-label="Drawing of a bread loaf"><rect width="240" height="150" fill="#fbe4c4"/><path d="M55 115V80c-22-6-12-40 25-40h80c37 0 47 34 25 40v35z" fill="#c9772c"/><path d="M95 52l-12 20M125 52l-12 20M155 52l-12 20" stroke="#f6d29b" stroke-width="7" stroke-linecap="round"/></svg>
+          <figcaption>Sandwich loaf</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 240 150" role="img" aria-label="Drawing of a birthday cake"><rect width="240" height="150" fill="#f8dcdc"/><rect x="65" y="65" width="110" height="55" rx="8" fill="#7a3f27"/><path d="M65 73q0-12 12-12h86q12 0 12 12v8q-9 12-18 0-9 12-18 0-9 12-19 0-9 12-18 0-9 12-19 0-9 12-18 0z" fill="#fff4e8"/><rect x="116" y="35" width="8" height="26" fill="#b4530f"/><circle cx="120" cy="28" r="7" fill="#f2b33d"/></svg>
+          <figcaption>Celebration cake</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 240 150" role="img" aria-label="Drawing of three chocolate chip cookies"><rect width="240" height="150" fill="#e8ecd9"/><g fill="#d18b45"><circle cx="70" cy="85" r="32"/><circle cx="125" cy="65" r="32"/><circle cx="175" cy="92" r="32"/></g><g fill="#4b2a18"><circle cx="60" cy="75" r="5"/><circle cx="80" cy="96" r="5"/><circle cx="118" cy="55" r="5"/><circle cx="138" cy="76" r="5"/><circle cx="168" cy="82" r="5"/><circle cx="186" cy="104" r="5"/></g></svg>
+          <figcaption>Chocolate chip cookies</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact us</h2>
+      <div class="grid">
+        <form class="card" id="form" novalidate>
+          <label>Your name<input name="name" autocomplete="name"><span class="error" data-for="name"></span></label>
+          <label>Phone number<input name="phone" type="tel" autocomplete="tel"><span class="error" data-for="phone"></span></label>
+          <label>Message<textarea name="message" rows="4"></textarea><span class="error" data-for="message"></span></label>
+          <button class="btn" type="submit">Send message</button>
+          <p id="status" role="status"></p>
+        </form>
+        <div class="card">
+          <h3>Visit us</h3>
+          <p>12 Sample Street, Your Town</p>
+          <div class="map">Map of the shop goes here</div>
+          <h3>Opening hours</h3>
+          <table>
+            <tr><td>Monday to Saturday</td><td>7 am – 9 pm</td></tr>
+            <tr><td>Sunday</td><td>8 am – 1 pm</td></tr>
+          </table>
+          <p>Phone: +91 00000 00000</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Amber Oven Bakery is a made-up business created as a portfolio sample.</footer>
+<script>
+const form = document.getElementById('form');
+const rules = {
+  name: v => v.length >= 2 || 'Enter your name.',
+  phone: v => (/^\+?[\d\s-]+$/.test(v) && /^\d{10,13}$/.test(v.replace(/\D/g, ''))) || 'Enter a phone number with 10 to 13 digits.',
+  message: v => v.length >= 5 || 'Write a short message.'
+};
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  let valid = true;
+  for (const [field, rule] of Object.entries(rules)) {
+    const result = rule(form.elements[field].value.trim());
+    form.querySelector(`[data-for="${field}"]`).textContent = result === true ? '' : result;
+    if (result !== true) valid = false;
+  }
+  document.getElementById('status').textContent = valid
+    ? 'Thank you. This is a demo, so nothing was sent.' : '';
+  if (valid) form.reset();
+});
+</script>
+</body>
+</html>
